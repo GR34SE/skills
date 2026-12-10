@@ -36,3 +36,10 @@ No legacy APIs or syntax in new code. Makes the agent look up the current LTS, s
 npx skills add GR34SE/skills --skill rip-van-winkle
 ```
 
+### [tidy-worktrees](skills/tidy-worktrees/SKILL.md)
+
+Puts every git worktree in `<repo>/.worktrees/<branch>` and tells which worktrees are safe to remove.
+
+```sh
+npx skills add GR34SE/skills --skill tidy-worktrees
+```
