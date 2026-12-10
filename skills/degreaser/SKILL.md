@@ -160,7 +160,9 @@ broader rewrite. Then verify the cleanup as a whole:
    move it to the ask class.
 
 Cleanup does not authorize commits, pushes or a PR. Leave those to the user or
-to the workflow that invoked you.
+to the workflow that invoked you. One case is decided here: when you run before
+a pull request that the user asked for, commit your fixes to its branch as a
+separate commit, so that the pull request contains them.
 
 ## 5. Report
 
