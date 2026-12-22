@@ -43,3 +43,11 @@ Puts every git worktree in `<repo>/.worktrees/<branch>` and tells which worktree
 ```sh
 npx skills add GR34SE/skills --skill tidy-worktrees
 ```
+
+### [pr-description](skills/pr-description/SKILL.md)
+
+Writes a pull request body a reviewer can judge in a minute: the reason, the change, before and after evidence, what was checked, and a risk table that is always visible.
+
+```sh
+npx skills add GR34SE/skills --skill pr-description
+```
