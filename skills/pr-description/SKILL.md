@@ -3,10 +3,8 @@ name: pr-description
 description: Writes a GitHub pull request body a reviewer can judge in a minute. It gives the reason, the change, real before and after evidence, what was checked, and a risk table. Use whenever you write or update a pull request body, also when you open the pull request as part of other work.
 metadata:
   credits:
-    author: Kun Chen
-    organisation: Infinitary
+    note: Inspired by Infinitary
     url: https://github.com/infinitary-labs/infinitary-apps
-    note: Adapted from the pull request story format of the Infinitary app. The risk table and the diagram section are new here.
 ---
 
 # PR description
