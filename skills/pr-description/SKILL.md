@@ -97,7 +97,7 @@ The levels are a fixed set: `🟢 Low`, `🟡 Medium`, `🔴 High`, and `⚪ Unk
 | Proof: how it was shown to work | Shown working end to end, as a user meets it, on the final version | Automated tests only, or shown on an earlier version | Not run, or only compiled and linted |
 | Dependencies: what it brings in | None changed | A patch or minor upgrade, or a new development-only dependency | A new runtime dependency, a major upgrade, or a new external service |
 
-- Write the level as emoji plus word, never the emoji alone. The colour must not be the only carrier of the meaning.
+- Write the level as emoji plus word, never the emoji alone. The colour must not be the only carrier of the meaning. Join them with `&nbsp;`, so a narrow column does not split them.
 - A 🟢 row has `—` in the Why column. Every other row has the level in bold and a Why of at most 12 words that names the concrete thing: which default, which table, which package. The eye then lands only on the rows that need it.
 - For a docs-only change, reading the rendered page counts as end to end.
 - Keep three columns, so the table fits a phone. The Proof row must agree with Checked. If Checked has a `❌` or `⏸` on the main scenario, Proof is not 🟢.
@@ -168,12 +168,12 @@ flowchart LR
 
 | Risk | Level | Why |
 | --- | --- | --- |
-| Reach | 🟢 Low | — |
-| Behaviour | **🔴 High** | <which default changes> |
-| Rollback | **🟡 Medium** | <which step a revert needs> |
-| Sensitive areas | 🟢 Low | — |
-| Proof | 🟢 Low | — |
-| Dependencies | **⚪ Unknown** | <what you could not find out> |
+| Reach | 🟢&nbsp;Low | — |
+| Behaviour | **🔴&nbsp;High** | <which default changes> |
+| Rollback | **🟡&nbsp;Medium** | <which step a revert needs> |
+| Sensitive areas | 🟢&nbsp;Low | — |
+| Proof | 🟢&nbsp;Low | — |
+| Dependencies | **⚪&nbsp;Unknown** | <what you could not find out> |
 
 <details>
 <summary>Not done</summary>
