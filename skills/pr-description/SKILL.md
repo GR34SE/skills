@@ -36,7 +36,7 @@ Keep this order. Leave out a section that has nothing to say, heading included.
 | Risk | The risk table, always open. | Never |
 | Not done | Known gaps and follow-ups, folded. | Nothing is left |
 
-A small pull request, such as a typo, a dependency bump or a one-line fix, has Why, What changed, Checked without the scenario table, and Risk.
+A small pull request, such as a typo, a dependency bump or a one-line fix, has Why, What changed, Checked without the scenario table, and Risk. Add Not done only when something is left.
 
 ## How it works
 
